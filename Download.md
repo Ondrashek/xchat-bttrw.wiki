@@ -50,7 +50,7 @@ Po napsání `/list` se vypíše seznam místností (kanálu). Pro vstup do mís
 
 ## Unix
 
-_xchat-bttrw_ není pro žádný Unix distribuován v binární podobě. Zdrojové kódy jsou v git repozitáři na adrese <https://github.com/liskin/xchat-bttrw>.
+_xchat-bttrw_ není pro žádný Unix distribuován v binární podobě. Zdrojové kódy jsou v git repozitáři na adrese <https://github.com/Ondrashek/xchat-bttrw>.
 
  - Pro prvotní check-out zdrojových kódu do adresáře `xchat-bttrw` zavolejte git clone: `git clone git://github.com/liskin/xchat-bttrw.git`
  - Pro přesun do adresáře `xchat-bttrw` zavolejte: `cd xchat-bttrw`
