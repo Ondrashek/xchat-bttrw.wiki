@@ -6,41 +6,16 @@ Stáhněte si instalační soubor <http://nomi.cz/download/releases/xchat-bttrw/
 
 ### Instalace
 
-Po stažení soubor spusťte. Mělo by se Vám zobrazit následující okno:
-
-[[media/xchat-bttrw-install1.png]]
-
-Klikněte na tlačítko **Další**
-
-[[media/xchat-bttrw-install2.png]]
-
-Pročtěte si licenci GPL a pokud souhlasíte vyberte **Souhlasím s podmínkami licenční smlouvy** a klikněte na tlačítko **Další**
-
-[[media/xchat-bttrw-install3.png]]
-
-Pokud chcete změnit adresář, kam bude program nainstalován klikněte na **Procházet...** a vyberte jiný adresář. V opačném případě pokračujte v instalaci tlačítkem **Další**.
-
-[[media/xchat-bttrw-install4.png]]
-
-Zde můžete změnit název položky, která se vytvoří v nabídce Start pro spuštění programu, popř. vypnout vytvoření odkazu v nabídce Start. Pro pokračování stiskněte tlačítko **Další**.
-
-[[media/xchat-bttrw-install5.png]]
-
-Pokud chcete vytvořit odkaz na plochu, popř. do rychlého spuštění zapněte dotyčné položky. Pro pokračování stiskněte tlačítko **Další**.
-
-[[media/xchat-bttrw-install6.png]]
-
-Rekapitulace před spuštěním instalace, pokud je vše vpořadku klikněte na tlačítko **Instalovat**.
-
-**Nyní probíhá instalace, vyčkejte prosím**
-
-[[media/xchat-bttrw-install7.png]]
-
-Vyplňte všechny políčka a klikněte na **Uložit**
-
-[[media/xchat-bttrw-install8.png]]
-
-Instalace je hotova, po stisknutí tlačítka **Dokončit** se program spustí.
+* Po stažení soubor spusťte
+* Klikněte na tlačítko **Další**
+* Pročtěte si licenci GPL a pokud souhlasíte vyberte **Souhlasím s podmínkami licenční smlouvy** a klikněte na tlačítko **Další**
+* Pokud chcete změnit adresář, kam bude program nainstalován klikněte na **Procházet...** a vyberte jiný adresář. V opačném případě pokračujte v instalaci tlačítkem **Další**.
+* Zde můžete změnit název položky, která se vytvoří v nabídce Start pro spuštění programu, popř. vypnout vytvoření odkazu v nabídce Start. Pro pokračování stiskněte tlačítko **Další**.
+* Pokud chcete vytvořit odkaz na plochu, popř. do rychlého spuštění zapněte dotyčné položky. Pro pokračování stiskněte tlačítko **Další**.
+* Rekapitulace před spuštěním instalace, pokud je vše vpořadku klikněte na tlačítko **Instalovat**.
+* **Nyní probíhá instalace, vyčkejte prosím**
+* Vyplňte všechny políčka a klikněte na **Uložit**
+* Instalace je hotova, po stisknutí tlačítka **Dokončit** se program spustí.
 
 Pokud jste vše udělali správně, tak se brána přihlásí a vypíše licenci.
 
