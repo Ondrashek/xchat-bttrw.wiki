@@ -1,5 +1,3 @@
-[[media/xchat-bttrw.png]]
-
 IRC brána pro přístup na český chatový portál <http://xchat.cz/>.
 
   * [[Download a instalace]]
@@ -12,5 +10,3 @@ IRC brána pro přístup na český chatový portál <http://xchat.cz/>.
   * [[Programátorská dokumentace]]
   * [[Koncepty]]
   * [[Model]]
-
-[[media/zavislost.png]]
